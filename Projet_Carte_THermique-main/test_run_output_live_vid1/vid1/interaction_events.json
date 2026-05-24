@@ -1,0 +1,142 @@
+[
+  {
+    "frame_number": 18,
+    "person_id": 1,
+    "interaction_type": "zone_interaction",
+    "hand_position": [
+      437,
+      208
+    ],
+    "hand_state": "in_zone",
+    "behavior_class": "shelf_right",
+    "confidence": 1.0,
+    "duration_frames": 19,
+    "duration_seconds": 1.451157106850989
+  },
+  {
+    "frame_number": 18,
+    "person_id": 2,
+    "interaction_type": "zone_interaction",
+    "hand_position": [
+      9,
+      169
+    ],
+    "hand_state": "in_zone",
+    "behavior_class": "shelf_left",
+    "confidence": 1.0,
+    "duration_frames": 19,
+    "duration_seconds": 1.451157106850989
+  },
+  {
+    "frame_number": 18,
+    "person_id": 3,
+    "interaction_type": "zone_interaction",
+    "hand_position": [
+      485,
+      322
+    ],
+    "hand_state": "in_zone",
+    "behavior_class": "shelf_right",
+    "confidence": 1.0,
+    "duration_frames": 19,
+    "duration_seconds": 1.451157106850989
+  },
+  {
+    "frame_number": 18,
+    "person_id": 4,
+    "interaction_type": "zone_interaction",
+    "hand_position": [
+      164,
+      123
+    ],
+    "hand_state": "in_zone",
+    "behavior_class": "shelf_left",
+    "confidence": 1.0,
+    "duration_frames": 19,
+    "duration_seconds": 1.451157106850989
+  },
+  {
+    "frame_number": 70,
+    "person_id": 10,
+    "interaction_type": "zone_interaction",
+    "hand_position": [
+      495,
+      259
+    ],
+    "hand_state": "in_zone",
+    "behavior_class": "shelf_right",
+    "confidence": 1.0,
+    "duration_frames": 19,
+    "duration_seconds": 1.451157106850989
+  },
+  {
+    "frame_number": 73,
+    "person_id": 13,
+    "interaction_type": "zone_interaction",
+    "hand_position": [
+      164,
+      123
+    ],
+    "hand_state": "in_zone",
+    "behavior_class": "shelf_left",
+    "confidence": 1.0,
+    "duration_frames": 19,
+    "duration_seconds": 1.451157106850989
+  },
+  {
+    "frame_number": 84,
+    "person_id": 1,
+    "interaction_type": "zone_interaction",
+    "hand_position": [
+      425,
+      158
+    ],
+    "hand_state": "in_zone",
+    "behavior_class": "shelf_right",
+    "confidence": 1.0,
+    "duration_frames": 19,
+    "duration_seconds": 1.451157106850989
+  },
+  {
+    "frame_number": 135,
+    "person_id": 10,
+    "interaction_type": "zone_interaction",
+    "hand_position": [
+      356,
+      270
+    ],
+    "hand_state": "in_zone",
+    "behavior_class": "shelf_center",
+    "confidence": 1.0,
+    "duration_frames": 19,
+    "duration_seconds": 1.451157106850989
+  },
+  {
+    "frame_number": 135,
+    "person_id": 22,
+    "interaction_type": "zone_interaction",
+    "hand_position": [
+      481,
+      258
+    ],
+    "hand_state": "in_zone",
+    "behavior_class": "shelf_right",
+    "confidence": 1.0,
+    "duration_frames": 19,
+    "duration_seconds": 1.451157106850989
+  },
+  {
+    "frame_number": 139,
+    "person_id": 18,
+    "interaction_type": "zone_interaction",
+    "hand_position": [
+      473,
+      174
+    ],
+    "hand_state": "in_zone",
+    "behavior_class": "shelf_right",
+    "confidence": 1.0,
+    "duration_frames": 19,
+    "duration_seconds": 1.451157106850989
+  }
+]

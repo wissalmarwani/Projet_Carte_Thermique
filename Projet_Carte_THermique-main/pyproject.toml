@@ -1,0 +1,99 @@
+[project]
+name = "hetmaps-cv-core"
+version = "0.1.0"
+description = "Retail Analytics Computer Vision Pipeline - Core Processing Engine"
+authors = [
+    {name = "Rassem Bali", email = "Balirasem15@outlook.com"}
+]
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.13"
+keywords = ["retail", "analytics", "computer-vision", "yolo", "heatmap", "person-detection"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    "djangorestframework>=3.16.1,<4.0.0",
+    "numpy>=2.4.1,<3.0.0",
+    "opencv-python>=4.13.0.90,<5.0.0.0",
+    "matplotlib>=3.10.8,<4.0.0",
+    "scipy>=1.17.0,<2.0.0",
+    "ultralytics>=8.4.7,<9.0.0",
+    "lap>=0.5.12,<0.6.0",
+    "PySide6>=6.8.0,<7.0.0",
+    "pandas>=3.0.0,<4.0.0",
+    "pymongo>=4.16.0,<5.0.0",
+    "mediapipe>=0.10.32,<0.11.0",
+    "scikit-learn>=1.8.0,<2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+    "black>=23.0.0",
+    "flake8>=6.0.0",
+    "mypy>=1.0.0",
+]
+notebook = [
+    "jupyter>=1.1.1,<2.0.0",
+    "ipykernel>=7.1.0,<8.0.0",
+    "ipython>=8.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Visshopai/Projet_Carte_THermique"
+Documentation = "https://github.com/Visshopai/Projet_Carte_THermique/blob/main/README.md"
+Repository = "https://github.com/Visshopai/Projet_Carte_THermique.git"
+Issues = "https://github.com/Visshopai/Projet_Carte_THermique/issues"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+name = "hetmaps-cv-core"
+version = "0.1.0"
+description = "Retail Analytics Computer Vision Pipeline"
+authors = ["Rassem Bali <Balirasem15@outlook.com>"]
+readme = "README.md"
+packages = [{include = "hetmaps_cv", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.13"
+djangorestframework = "^3.16.1"
+numpy = "^2.4.1"
+opencv-python = "^4.13.0"
+matplotlib = "^3.10.8"
+scipy = "^1.17.0"
+ultralytics = "^8.4.7"
+lap = ">=0.5.12,<0.6.0"
+PySide6 = ">=6.8.0,<7.0.0"
+pandas = "^3.0.0"
+pymongo = "^4.16.0"
+mediapipe = "^0.10.32"
+scikit-learn = "^1.8.0"
+
+[tool.poetry.dev-dependencies]
+pytest = "^7.0.0"
+pytest-cov = "^4.0.0"
+black = "^23.0.0"
+flake8 = "^6.0.0"
+mypy = "^1.0.0"
+
+[tool.black]
+line-length = 100
+
+[tool.mypy]
+python_version = "3.13"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false

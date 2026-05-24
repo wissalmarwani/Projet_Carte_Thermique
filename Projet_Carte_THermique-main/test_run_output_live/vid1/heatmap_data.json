@@ -1,0 +1,14 @@
+{
+  "video_info": {
+    "width": 634,
+    "height": 360,
+    "fps": 13.093,
+    "total_frames": 1283
+  },
+  "touched_positions": [],
+  "bought_positions": [],
+  "statistics": {
+    "total_touched": 0,
+    "total_bought": 0
+  }
+}

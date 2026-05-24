@@ -1,0 +1,130 @@
+{
+  "camera_id": "vid1",
+  "camera_position": "Unknown",
+  "frame_width": 634,
+  "frame_height": 360,
+  "video_path": "vid1.mp4",
+  "floor_plan_path": "test_assets\\floor_maps\\floor_plan.png",
+  "linked_zones": [
+    {
+      "id": "zone_1",
+      "name": "Zone 1",
+      "video_points": [
+        [
+          428,
+          186
+        ],
+        [
+          406,
+          302
+        ],
+        [
+          589,
+          318
+        ],
+        [
+          609,
+          216
+        ]
+      ],
+      "floor_points": [
+        [
+          796,
+          397
+        ],
+        [
+          779,
+          481
+        ],
+        [
+          850,
+          471
+        ],
+        [
+          873,
+          414
+        ]
+      ]
+    },
+    {
+      "id": "zone_2",
+      "name": "Zone 2",
+      "video_points": [
+        [
+          10,
+          85
+        ],
+        [
+          14,
+          228
+        ],
+        [
+          118,
+          229
+        ],
+        [
+          91,
+          75
+        ]
+      ],
+      "floor_points": [
+        [
+          165,
+          152
+        ],
+        [
+          174,
+          368
+        ],
+        [
+          271,
+          350
+        ],
+        [
+          247,
+          153
+        ]
+      ]
+    },
+    {
+      "id": "zone_3",
+      "name": "Zone 3",
+      "video_points": [
+        [
+          100,
+          70
+        ],
+        [
+          190,
+          52
+        ],
+        [
+          313,
+          207
+        ],
+        [
+          184,
+          262
+        ]
+      ],
+      "floor_points": [
+        [
+          315,
+          161
+        ],
+        [
+          466,
+          163
+        ],
+        [
+          466,
+          399
+        ],
+        [
+          314,
+          387
+        ]
+      ]
+    }
+  ]
+}

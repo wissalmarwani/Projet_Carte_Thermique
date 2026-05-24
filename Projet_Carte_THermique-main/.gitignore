@@ -1,0 +1,118 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+pyvenv.cfg
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+.VS*/
+*.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+.jupyter/
+
+# IPython
+.ipython/
+profile_default/
+
+# Poetry
+poetry.lock
+*.lockfile
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Black formatter
+.black/
+
+# flake8
+.flake8
+
+# Data and outputs
+output/
+outputs/
+heatmaps/
+results/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.jpg
+*.png
+*.jpeg
+
+# Models
+models/
+*.pt
+*.pth
+*.weights
+
+# Database
+*.db
+*.sqlite3
+*.mongod
+
+# Environment files
+.env
+.env.local
+.env.*.local
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+.directory
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*~
+*.swp
+*.swo
+
+# Documentation
+docs/_build/
+site/

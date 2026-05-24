@@ -1,0 +1,48 @@
+{
+  "video_info": {
+    "fps": 10.0,
+    "width": 640,
+    "height": 480,
+    "total_frames": 10
+  },
+  "tracking_stats": {
+    "total_tracks": 0,
+    "lost_tracks": 0,
+    "active_tracks": 0,
+    "total_interactions": 0,
+    "total_touched": 0,
+    "total_bought": 0,
+    "total_put_back": 0
+  },
+  "parameters": {
+    "person_confidence_threshold": 0.5,
+    "movement_threshold": 20.0,
+    "min_stop_duration": 30,
+    "confidence_threshold": 0.6,
+    "interaction_dwell_seconds": 1.5
+  },
+  "product_zones": [
+    {
+      "id": "shelf_left",
+      "x1": 0,
+      "y1": 144,
+      "x2": 213,
+      "y2": 432
+    },
+    {
+      "id": "shelf_center",
+      "x1": 213,
+      "y1": 144,
+      "x2": 426,
+      "y2": 432
+    },
+    {
+      "id": "shelf_right",
+      "x1": 426,
+      "y1": 144,
+      "x2": 640,
+      "y2": 432
+    }
+  ],
+  "trackers": {}
+}

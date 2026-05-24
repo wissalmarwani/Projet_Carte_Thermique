@@ -1,0 +1,95 @@
+{
+  "video_info": {
+    "width": 634,
+    "height": 360,
+    "fps": 13.093,
+    "total_frames": 1283
+  },
+  "touched_positions": [
+    {
+      "x": 437,
+      "y": 208,
+      "frame_number": 18,
+      "person_id": 1,
+      "confidence": 1.0,
+      "behavior_class": "shelf_right"
+    },
+    {
+      "x": 9,
+      "y": 169,
+      "frame_number": 18,
+      "person_id": 2,
+      "confidence": 1.0,
+      "behavior_class": "shelf_left"
+    },
+    {
+      "x": 485,
+      "y": 322,
+      "frame_number": 18,
+      "person_id": 3,
+      "confidence": 1.0,
+      "behavior_class": "shelf_right"
+    },
+    {
+      "x": 164,
+      "y": 123,
+      "frame_number": 18,
+      "person_id": 4,
+      "confidence": 1.0,
+      "behavior_class": "shelf_left"
+    },
+    {
+      "x": 495,
+      "y": 259,
+      "frame_number": 70,
+      "person_id": 10,
+      "confidence": 1.0,
+      "behavior_class": "shelf_right"
+    },
+    {
+      "x": 164,
+      "y": 123,
+      "frame_number": 73,
+      "person_id": 13,
+      "confidence": 1.0,
+      "behavior_class": "shelf_left"
+    },
+    {
+      "x": 425,
+      "y": 158,
+      "frame_number": 84,
+      "person_id": 1,
+      "confidence": 1.0,
+      "behavior_class": "shelf_right"
+    },
+    {
+      "x": 356,
+      "y": 270,
+      "frame_number": 135,
+      "person_id": 10,
+      "confidence": 1.0,
+      "behavior_class": "shelf_center"
+    },
+    {
+      "x": 481,
+      "y": 258,
+      "frame_number": 135,
+      "person_id": 22,
+      "confidence": 1.0,
+      "behavior_class": "shelf_right"
+    },
+    {
+      "x": 473,
+      "y": 174,
+      "frame_number": 139,
+      "person_id": 18,
+      "confidence": 1.0,
+      "behavior_class": "shelf_right"
+    }
+  ],
+  "bought_positions": [],
+  "statistics": {
+    "total_touched": 10,
+    "total_bought": 0
+  }
+}

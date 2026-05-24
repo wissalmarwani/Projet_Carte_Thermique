@@ -1,0 +1,97 @@
+{
+  "video_info": {
+    "fps": 13.093,
+    "width": 634,
+    "height": 360,
+    "total_frames": 1283
+  },
+  "tracking_stats": {
+    "total_tracks": 15,
+    "lost_tracks": 175,
+    "active_tracks": 8,
+    "total_interactions": 0,
+    "total_touched": 0,
+    "total_bought": 0,
+    "total_put_back": 0
+  },
+  "parameters": {
+    "person_confidence_threshold": 0.5,
+    "movement_threshold": 20.0,
+    "min_stop_duration": 30,
+    "confidence_threshold": 0.6,
+    "interaction_dwell_seconds": 1.5
+  },
+  "product_zones": [],
+  "trackers": {
+    "1": {
+      "total_frames_tracked": 166,
+      "total_tracking_time_seconds": 12.678530512487589,
+      "average_confidence": 0.868525093793869,
+      "track_state": "active",
+      "hits": 166
+    },
+    "2": {
+      "total_frames_tracked": 166,
+      "total_tracking_time_seconds": 12.678530512487589,
+      "average_confidence": 0.6082075536251068,
+      "track_state": "active",
+      "hits": 166
+    },
+    "6": {
+      "total_frames_tracked": 76,
+      "total_tracking_time_seconds": 5.804628427403956,
+      "average_confidence": 0.6625586986541748,
+      "track_state": "active",
+      "hits": 76
+    },
+    "10": {
+      "total_frames_tracked": 113,
+      "total_tracking_time_seconds": 8.630565951271672,
+      "average_confidence": 0.8778554439544678,
+      "track_state": "active",
+      "hits": 113
+    },
+    "13": {
+      "total_frames_tracked": 106,
+      "total_tracking_time_seconds": 8.095929122431833,
+      "average_confidence": 0.6925581932067871,
+      "track_state": "active",
+      "hits": 106
+    },
+    "18": {
+      "total_frames_tracked": 34,
+      "total_tracking_time_seconds": 2.596807454364928,
+      "average_confidence": 0.657415759563446,
+      "track_state": "active",
+      "hits": 34
+    },
+    "20": {
+      "total_frames_tracked": 65,
+      "total_tracking_time_seconds": 4.964484839227068,
+      "average_confidence": 0.6327037274837494,
+      "track_state": "active",
+      "hits": 65
+    },
+    "22": {
+      "total_frames_tracked": 51,
+      "total_tracking_time_seconds": 3.8952111815473915,
+      "average_confidence": 0.8371695399284362,
+      "track_state": "active",
+      "hits": 51
+    },
+    "24": {
+      "total_frames_tracked": 20,
+      "total_tracking_time_seconds": 1.5275337966852516,
+      "average_confidence": 0.6846525430679321,
+      "track_state": "lost",
+      "hits": 20
+    },
+    "26": {
+      "total_frames_tracked": 2,
+      "total_tracking_time_seconds": 0.15275337966852517,
+      "average_confidence": 0.6241946518421173,
+      "track_state": "lost",
+      "hits": 2
+    }
+  }
+}
